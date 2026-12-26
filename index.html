@@ -9,25 +9,150 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <section class="bg-[#1C1C1C] relative min-h-screen  text-white overflow-hidden">
-        <header class="py-14 px-36 flex gap-40">
-            <a href="#" class="font-['Inter'] font-extrabold text-4xl font-style: italic">Homees.</a>
-            <nav class="flex items-center gap-32 ml-8">
-                
-                <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Home</a>
-                <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Service</a>
-                <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Property</a>
-                <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">About</a>
-                
-            <!--ИКОНКИ-->
-            <div class="flex w-5 h-5 gap-10 ml-20 ">
-                <img src="images.png/phone.png" class="hover:brightness-75">
-                <img src="images.png/search.png" class="hover:brightness-75">
-                <img src="images.png/burger.png" class="hover:brightness-75">
-            </div>
-            </nav>
+<body class="bg-[#1C1C1C] text-white">
+    <section class="bg-[#1C1C1C] relative min-h-screen text-white overflow-hidden">
+        <header class="max-w-[1440px] mx-auto px-5 pt-6 md:px-10 md:pt-10 lg:px-24 xl:px-36 lg:pt-14 flex items-center justify-between gap-6">
+        
+            <!-- Логотип -->
+            <a href="#" class="font-['Inter'] font-extrabold italic text-2xl sm:text-3xl lg:text-4xl shrink-0">
+                Homees.
+            </a>
+
+            <!-- Навигация (скрыта на телефоне, появляется с lg / 1024px) -->
+                <nav class="hidden lg:flex items-center gap-10 xl:gap-20">
+                    <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Home</a>
+                    <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Service</a>
+                    <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">Property</a>
+                    <a href="#" class="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-neutral-400 after:transition-transform after:duration-200 hover:after:scale-x-100">About</a>
+                </nav>
+                <!-- ИКОНКИ -->
+                <div class="flex items-center gap-5 sm:gap-7 lg:gap-10 shrink-0">
+                    <img src="images.png/phone.png" alt="Phone" class="w-5 h-5 cursor-pointer hover:brightness-75 transition">
+                    <img src="images.png/search.png" alt="Search" class="w-5 h-5 cursor-pointer hover:brightness-75 transition">
+                    <img src="images.png/burger.png" alt="Menu" class="w-5 h-5 cursor-pointer hover:brightness-75 transition">
+                </div>
+
         </header>
+
+        <!--ДОМ И КНОПКА-->
+        
+        <div class="flex">
+            <!--ЛЕВАЯ ЧАСТЬ-->
+            <div class="ml-[190px]">
+                <div class="mt-[130px] text-4xl">
+                    Last 13+ Years Of Realastate Experience
+                </div>
+                <button class="mt-8 w-64 h-20  bg-[#C6C6C6] text-3xl text-black hover:bg-[#D4D4D4]">
+                    Explore
+                </button>
+            
+            <div class="flex gap-5">
+                    <div class="">
+                        <!-- изменено: два class объединены в один; в ссылке Instagram убран лишний "/" -->
+                        <a href="https://www.linkedin.com/"><img src="images.png/ln.png" class="mt-[100px] hover:brightness-75 transition"></a>
+                        <a href="https://www.instagram.com/"><img src="images.png/inst.png" class="mt-14 hover:brightness-75 transition"></a>
+                        <a href="https://www.facebook.com/"><img src="images.png/facebook.png" class="mt-14 hover:brightness-75 transition"></a>
+                    </div>
+                <div class="mt-[150px]">
+                    <img src="images.png/arrow.png">
+                </div>
+            </div>
+
+            </div>
+            <!--ПРАВАЯ ЧАСТЬ-->
+            
+            <div class="h-[700px] overflow-hidden ">
+                <img src="images.png/mod-house.png">
+            </div>
+        </div>
     </section>
+            <hr class="border-white/50 border-t-2">
+    <section class="py-24">
+        
+    <div class="flex gap-[500px]">
+        <div id="title" class="ml-[320px] font-['Inter'] font-extrabold text-4xl">
+            Apartment
+        </div>
+        <div class="flex gap-10  ">
+            <button id="prev" class="flex h-16 w-16 items-center justify-center bg-[#8D8684] transition-opacity hover:opacity-90">
+                <img src="images.png/Arrow 2.png" >
+            </button>
+            
+            <button id="next" class="flex h-16 w-16 items-center justify-center bg-[#ffff] transition-opacity hover:opacity-90">
+                <img src="images.png/Arrow 3.png" >
+            </button>
+            
+        </div>
+    </div>
+
+        <div id="slider" class="flex items-end h-3/4 mx-auto ">
+            <img src="images.png/home1.png" class="card min-w-0 flex-[2] h-96 object-cover object-top">
+            
+            <img src="images.png/home2.png" class="card min-w-0 flex-1 h-[330px] object-cover object-top">
+            
+            <img src="images.png/home3.png" class="card min-w-0 flex-1 h-[330px] object-cover mix-blend-lighten">
+        </div>
+    
+    <div class="flex gap-40 justify-center font-['Inter'] mt-24">
+        <div class="">
+            <div class="text-5xl">
+                2,00,000
+            </div>
+            <div class="text-2xl mt-2">
+                Happy Homes
+            </div>
+        </div>
+            <!-- изменено: вертикальная белая линия 1px -->
+            <div class="w-px h-24 bg-white/50"></div>
+        <div class="">
+            <div class="text-5xl mt-2 ">
+                6000+ Ar
+            </div>
+            <div class="text-2xl ">
+                Reserved Land
+            </div>
+        </div>
+            <!-- изменено: вертикальная белая линия 1px -->
+            <div class="w-px h-24 bg-white/50"></div>
+        <div class="">
+            <div class="text-5xl mt-2">
+                100k+
+            </div>
+            <div class="text-2xl">
+                Reserved Land
+            </div>
+        </div>
+    </div>
+    
+    
+    </section>
+
+
+    <script>
+        const slider=document.getElementById('slider');
+        const title=document.getElementById('title');
+        const prev=document.getElementById('prev');
+        const next=document.getElementById('next');
+
+        // изменено: убрана смена заголовка
+            function update() {
+                [...slider.children].forEach((card, i) => {
+                    card.classList.toggle('flex-[2]', i === 0);
+                    card.classList.toggle('h-80', i === 0);
+                    card.classList.toggle('flex-1', i !== 0);
+                    card.classList.toggle('h-[270px]', i !== 0);
+                });
+            }
+        
+            next.onclick = () => {
+                slider.append(slider.firstElementChild);
+                update(); // добавлено
+            };
+
+            prev.onclick = () => {
+                slider.prepend(slider.lastElementChild);
+                update(); // добавлено
+            };
+</script>
 </body>
 </html>
